@@ -1,0 +1,39 @@
+{
+  "title": "The Third Word Is a Three-Body Problem: Semantic Irreducibility as a Measurable Interaction Term",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Ross, Logan"
+    }
+  ],
+  "description": "A short mathematical essay proposing a measurable test for irreducible semantic interaction in short language strings. The central claim is that meaning is not detected directly; instead, semantic irreducibility is detected when the third-order Mobius coefficient of an observable semantic effect is nonzero relative to an interpreter, context distribution, and target.",
+  "keywords": [
+    "semantic irreducibility",
+    "interaction information",
+    "Mobius inversion",
+    "three-body interaction",
+    "language models",
+    "higher-order semantics"
+  ],
+  "license": "cc-by-4.0",
+  "version": "0.1",
+  "publication_date": "2026-06-19",
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1007/BF02289159",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1004.2515",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF00531932",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    }
+  ]
+}
